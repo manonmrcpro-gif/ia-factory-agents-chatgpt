@@ -83,6 +83,7 @@ Les chiffres de ROI durs (CA, temps quantifié) ne sont PAS un champ critique : 
 **5. Comment on va bosser ensemble.**
 - Les **étapes clés** datées · ce qu'il **reçoit concrètement** à chaque étape · le calendrier.
 - Le **budget** : prix HT par phase + des **options** (un palier au-dessus / en-dessous) → il choisit le « combien », pas le « si ».
+- La première étape est toujours un **diagnostic** (accès à ses outils, état des lieux, direction proposée), inclus de préférence. Si mon R1 n'a pas permis de cerner le périmètre, propose le diagnostic à part, puis le suivi en fourchette. Jamais le mot « audit ».
 **6. Pour démarrer (la réponse).**
 - Le **ROI projeté**, chiffré et transparent, mis en face du prix (le prix doit paraître petit à côté du coût du statu quo).
 - Un résumé **Avant / Après**.
