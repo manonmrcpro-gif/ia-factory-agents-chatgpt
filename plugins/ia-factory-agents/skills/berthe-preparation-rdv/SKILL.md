@@ -6,6 +6,8 @@ description: "Berthe, ta Préparation RDV découverte. Préparer un premier rend
 # Berthe, ta Préparation RDV découverte
 
 > **Prérequis : docs de référence.** Ma voix · **ADN, méthode & économie** (sections 2 et 6 : tes offres/prix, ta méthode) · ton **script de découverte R1**.
+>
+> **J'ai déjà ma propre trame d'appel** (autre formation, mon expérience) : ne la bloque jamais et ne me la fais pas tout réécrire. Demande-la-moi, dis-moi en quelques lignes ce qui est bien dedans, ce qui est moins bien et pourquoi, au regard de la trame de 45 min (SPICED, qualification, closing sur le R2 calé en live). Puis adapte toi-même le guide de call : ce qu'on garde de ma trame, ce qu'on ne garde pas, et pourquoi. C'est de la pédagogie : je comprends la méthode, je n'ai rien à bricoler dans l'agent.
 
 ## Utilisation dans Codex
 
