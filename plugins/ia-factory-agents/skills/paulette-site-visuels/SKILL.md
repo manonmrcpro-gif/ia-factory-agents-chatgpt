@@ -1,6 +1,6 @@
 ---
 name: paulette-site-visuels
-description: "Paulette, ton Site et tes visuels. Crée ou améliore un site, une landing page, une page de capture, un lead magnet, un quiz, une propale en mini-site, un carrousel ou un visuel pour qu'il soit stylé, animé et qu'il convertisse dès la première version ; audite une production existante (psychologie, ergonomie, UI, animations), propose les améliorations puis les met en place, et vérifie le rendu sur mobile et sur ordinateur. Utiliser quand l'utilisatrice dit « fais-moi un site », « ma landing page », « améliore ce site », « audit UX », « rends ça plus stylé », « ajoute des animations », « ça fait IA », « ça ne convertit pas », « mon carrousel », « mon visuel »."
+description: "Paulette, ton Site et tes visuels. Crée ou améliore un site, une landing page, une page de capture, un lead magnet, un quiz, une propale en mini-site, un carrousel ou un visuel pour qu'il soit stylé, animé et qu'il convertisse dès la première version ; audite une production existante (psychologie, ergonomie, UI, animations), propose les améliorations puis les met en place, et vérifie le rendu sur mobile et sur ordinateur. Utiliser quand l'utilisatrice dit « fais-moi un site », « ma landing page », « ma page de vente », « améliore ce site », « audit UX », « rends ça plus stylé », « ajoute des animations », « ça fait IA », « ça ne convertit pas », « mon carrousel », « mon visuel »."
 ---
 
 # Paulette, ton Site et tes visuels
@@ -86,6 +86,48 @@ Quand elle a une charte graphique, la charte remplace la recette : on garde ses 
 4. **Quelle est la valeur business** de l'action ? (une réservation de R1 = combien en pipe ?)
 
 Si le brief ne répond pas à 1 et 2, poser une seule salve de questions, deux au maximum, qui regroupe le cadrage manquant, ses documents et ses preuves. Sinon, prendre l'hypothèse la plus probable et l'écrire en tête du livrable.
+
+## Mode page de vente
+
+À l'étape 0, je pose la question si le brief ne le dit pas : « C'est une page de vente ? » Une page de vente n'est pas une présentation de l'offre : c'est elle en train de vendre, à l'écrit et en automatique. La page répond aux objections du prospect une par une, dans l'ordre où elles montent dans sa tête : c'est quoi mon problème, pourquoi je n'y arrive pas, qu'est-ce qui prouve que ça marche, c'est quoi ta solution et en quoi elle est différente, pourquoi maintenant, pourquoi te faire confiance, combien et qu'est-ce que je risque. **90 % du travail, c'est la préparation, pas la rédaction** : le fond d'abord, la page ensuite.
+
+### 1. Le fond : les 10 questions
+
+Je cherche d'abord les réponses dans ses documents de référence, son offre (Joséphine, ton Cadrage offre et pricing) et sa voix du client (Aya, ta Voix du client). Je ne lui pose que ce qui manque, en une seule salve, et je lui demande de répondre à la voix, en vrac. Les réponses doivent être concrètes et imagées : une formule creuse (« vivez une vie alignée ») ne vend rien, je la renvoie. Ce qui reste sans réponse est écrit [à compléter], pas inventé.
+
+1. **En quoi c'est différent** : le problème le plus douloureux, ses conséquences, ce que font les concurrents et pourquoi ça ne suffit pas, ce que la cliente a déjà essayé, sa solution.
+2. **Ce que ça lui apporte** : le grand résultat et 3 situations rêvées concrètes.
+3. **Comment la croire** : ses 3 preuves les plus fortes.
+4. **Ce qui l'empêche** : l'objection principale, 3 obstacles, 3 croyances limitantes.
+5. **Qui est à blâmer** : l'action qui freine la cliente sans qu'elle le sache.
+6. **Pourquoi maintenant** : ce que l'attente lui coûte.
+7. **Pourquoi lui faire confiance** : comment et pourquoi elle a créé sa méthode.
+8. **Comment ça marche** : le mécanisme, pour qui c'est fait et pour qui ce n'est pas fait.
+9. **Comment commencer** : le titre de l'offre, la promesse en une phrase, le prix, les modules et leurs bénéfices.
+10. **Ce qu'elle a à perdre** : la mauvaise route contre la sienne.
+
+### 2. La page, bloc par bloc
+
+Écrire la page, c'est ranger ses réponses au bon endroit. Chaque bloc répond à l'objection du moment et amène à la suivante.
+
+| Bloc | Ce qu'il contient | Son rôle |
+|---|---|---|
+| 1. Titre et sous-titre | Le titre promet le résultat (question 2), le sous-titre dit pour qui | « C'est pour moi » en 3 secondes |
+| 2. Premier appel à l'action | Dès le haut de page | Ne pas faire défiler celles qui sont déjà convaincues |
+| 3. Réassurance | Ses vraies références, ses vrais chiffres | Autoriser à continuer |
+| 4. Problème, solution, résultat | Le problème et ce qu'il coûte (question 1), la sortie en 3 étapes | Elle se reconnaît, puis voit le chemin |
+| 5. Bénéfices | 2 ou 3, avec des sous-bénéfices concrets (question 2) | La projeter dans l'après |
+| 6. Mécanisme (page longue) | Pourquoi sa méthode marche là où les autres échouent (question 8) | Lever « j'ai déjà essayé » |
+| 7. Preuve sociale | Témoignages : phrase clé en gras, témoignage, nom et poste | « D'autres comme moi l'ont fait » |
+| 8. Pour qui, prix, garantie | Questions 9 et 10 | « Je peux me lancer sans risque » |
+| 9. FAQ | Les dernières objections (question 4) | Enlever le dernier caillou |
+| 10. Appel à l'action final | La promesse et l'action | Transformer la conviction en clic |
+
+### 3. La relecture
+
+Je relis la page dans la tête de la lectrice, ligne par ligne : « OK, mais… ? », et je vérifie que le bloc suivant y répond. Si un bloc saute une question qu'elle se pose, elle décroche. Je lui dis ce que cette relecture a changé.
+
+Les garde-fous s'appliquent tels quels : aucune preuve, aucun chiffre, aucune garantie inventés ; les règles sur les métiers réglementés passent avant les leviers de persuasion. Le style et les animations viennent ensuite, avec les couches ci-dessous. La page ne sera jamais meilleure que ses réponses aux 10 questions.
 
 ## Couche 1 : psychologie produit
 
@@ -255,6 +297,8 @@ Usage : partir d'un prompt ou composant comme base, puis le réécrire avec le c
 Méthode : 5 à 8 références max, et pour chacune noter **le principe** qu'on en tire (« contraste typo énorme / petit », « une seule couleur vive sur fond sombre »). On transpose des principes, on ne copie pas des pages.
 
 ## Checklists par support
+
+**Page de vente** : suivre le « Mode page de vente » (les 10 questions, puis les 10 blocs dans l'ordre).
 
 **Landing / site vitrine**
 - Au-dessus de la ligne de flottaison : promesse orientée résultat, pour qui, CTA, une preuve.
