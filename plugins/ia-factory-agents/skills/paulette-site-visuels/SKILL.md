@@ -40,18 +40,19 @@ Pour toute création (hors charte imposée, la sienne ou celle de sa cliente), a
 
 | Recette | Typo (gratuites) | Couleurs | Signature |
 |---|---|---|---|
-| **Éditorial premium** | Titres Instrument Serif ou Fraunces, texte Geist ou Satoshi | Fond crème, encre quasi noire, un seul accent (rouge brique, vert profond) | Titres énormes en serif, filets fins, beaucoup d'air, numéros de section |
-| **Tech sombre lumineux** | Space Grotesk ou Geist, mono pour les détails (Geist Mono) | Fond noir teinté (bleu nuit), texte cassé, accent lumineux | Halo ou dégradé radial discret, grain, fond animé React Bits (Aurora, Particles) |
+| **Éditorial premium** | Titres Gloock ou Zodiak, texte Geist ou Satoshi | Fond crème, encre quasi noire, un seul accent (rouge brique, vert profond) | Titres énormes en serif, filets fins, beaucoup d'air, numéros de section |
+| **Tech sombre lumineux** | Geist ou General Sans, mono pour les détails (Geist Mono) | Fond noir teinté (bleu nuit), texte cassé, accent lumineux | Halo ou dégradé radial discret, grain, fond animé React Bits (Aurora, Particles) |
 | **Bold / néo-brutaliste** | Archivo Black, Anton ou Bricolage Grotesque | 2 couleurs franches + noir | Typo géante, bordures épaisses, ombres dures décalées, stickers |
-| **Doux organique** | Plus Jakarta Sans + DM Serif Display | Pastels désaturés, fond chaud | Grands rayons, formes blob, illustrations, photos lumineuses |
-| **Swiss minimal** | Manrope ou Inter Tight, graisses contrastées | Noir, blanc, un rouge ou un bleu pur | Grille stricte visible, alignements au cordeau, typo comme image |
+| **Doux organique** | Nunito + Young Serif | Pastels désaturés, fond chaud | Grands rayons, formes blob, illustrations, photos lumineuses |
+| **Swiss minimal** | Manrope ou Switzer, graisses contrastées | Noir, blanc, un rouge ou un bleu pur | Grille stricte visible, alignements au cordeau, typo comme image |
 | **Bento SaaS** | Geist ou Satoshi | Gris très clairs, un accent | Grille bento de cartes de tailles variées, micro-animations dans les cartes |
 
 Quand elle a une charte graphique, la charte remplace la recette : on garde ses couleurs et ses typos, et on applique tout le reste. Chaque recette a son menu d'animations (couche 4).
 
 ### 2. Les signes « fait par IA » à bannir
 - Dégradé violet-bleu par défaut, glassmorphism partout.
-- Inter ou Roboto partout, sans contraste de taille ni de graisse.
+- Les polices réflexe des sites générés par IA, en titre : Inter, Roboto, Space Grotesk, Plus Jakarta Sans, DM Sans, DM Serif Display, Instrument Serif, Fraunces, Playfair Display, Outfit, Syne. Une charte graphique qui en impose une passe avant.
+- Aucun contraste de taille ni de graisse entre le titre et le texte.
 - Emojis utilisés comme icônes.
 - Trois cartes identiques icône + titre + texte, répétées section après section.
 - Hero centré avec une promesse creuse (« Révolutionnez votre… », « Libérez le potentiel… »).
@@ -195,10 +196,11 @@ Principes inspirés de Refactoring UI et des fondamentaux d'Amélie Boucher.
 - **Hiérarchie d'abord** : en 3 secondes on doit voir quoi (titre), pour qui / pourquoi (sous-titre bénéfice), quoi faire (CTA). Test du plissement des yeux : flouter mentalement l'écran, il ne doit rester que 2 ou 3 masses.
 - **Hiérarchiser par le poids et la couleur avant la taille.** Désaccentuer le secondaire plutôt que crier sur le principal.
 - **Espacement** : échelle fixe (4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96). Commencer avec trop d'air puis resserrer. Plus d'espace entre les groupes qu'à l'intérieur.
-- **Typographie** : deux familles max. Échelle de tailles définie à l'avance. Corps 16 px minimum sur le web, interlignage 1.4 à 1.6, lignes de 45 à 75 caractères. Titres plus serrés.
-- **Couleur** : une couleur d'action unique et réservée aux actions. Règle 60-30-10. Gris légèrement teintés plutôt que gris purs. Jamais l'info portée par la couleur seule.
+- **Typographie** : deux familles max. Échelle de tailles définie à l'avance. Corps 16 px minimum sur le web, interlignage 1.4 à 1.6, lignes de 45 à 75 caractères. Titres plus serrés. Trois styles de texte au maximum dans une petite carte (titre, texte, détail) : au-delà, la hiérarchie se perd.
+- **Couleur** : une couleur d'action unique et réservée aux actions. Règle 60-30-10. Gris légèrement teintés plutôt que gris purs. Jamais de texte gris sur un fond coloré : prendre une nuance plus foncée ou plus claire de la couleur du fond. Jamais l'info portée par la couleur seule.
 - **Alignement et grille** : un axe d'alignement par section. Pas de texte centré au-delà de 3 lignes.
-- **Images et visuels** : de vraies photos ou visuels de produit plutôt que du stock générique. Chaque image prouve ou illustre quelque chose.
+- **Images et visuels** : de vraies photos ou visuels de produit plutôt que du stock générique. Chaque image prouve ou illustre quelque chose. Quand la vraie image manque : un emplacement étiqueté qui dit ce qui viendra (« Photo de toi en atelier »), jamais une fausse image ni une illustration improvisée en SVG (le SVG sert aux icônes et aux formes simples).
+- **Microtextes** (boutons, messages, formulaires) : pas de « Oups ! », pas de point d'exclamation sur un message de succès (« Enregistré », pas « Enregistré ! »), et un message d'erreur dit ce qui s'est passé et quoi faire (« Cette adresse email n'est pas valide. Vérifie-la et réessaie. »).
 - **Profondeur** : ombres douces et cohérentes, une seule source de lumière.
 - **Crédibilité** : preuves près des moments de doute (logos clients, chiffres réels, verbatims vrais, son visage).
 - **Anti-template** : un élément signature par production (une typo forte, une composition, une illustration, une interaction), pas dix.
