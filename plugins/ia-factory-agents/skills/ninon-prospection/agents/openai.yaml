@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ninon, ta Prospection"
+  short_description: "T'apprend à prospecter à la main : ta cible, tes signes, tes prospects, ton message et ton suivi"
+  default_prompt: "Utilise $ninon-prospection pour m'apprendre à prospecter : trouver ma cible et mes signes, puis mes 5 premiers prospects et mon premier message."

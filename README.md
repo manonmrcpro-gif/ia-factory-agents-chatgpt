@@ -1,6 +1,6 @@
 # IA Factory : Agents pour Codex
 
-16 skills en français (17 agents + l'interview) issus de la bibliothèque Notion IA Factory. Version 1.0.0, adaptée le 22 septembre 2026. Chaque skill conserve sa méthode métier, ses données d’entrée et ses livrables ; les exemples et gabarits sont chargés séparément.
+19 skills en français (18 agents + l'interview) issus de la bibliothèque Notion IA Factory. Version 1.0.0, adaptée le 22 septembre 2026. Chaque skill conserve sa méthode métier, ses données d’entrée et ses livrables ; les exemples et gabarits sont chargés séparément.
 
 ## Installer
 
@@ -18,7 +18,7 @@ Alternative locale : cloner le dépôt puis copier les dossiers de `plugins/ia-f
 
 La procédure marketplace suit la [documentation officielle OpenAI](https://developers.openai.com/plugins/build/plugins).
 
-## Les skills (17 agents + l'interview)
+## Les skills (18 agents + l'interview)
 
 | Agent | Skill |
 | --- | --- |
@@ -40,6 +40,7 @@ La procédure marketplace suit la [documentation officielle OpenAI](https://deve
 | Coco, ta Stratégie édito | [coco-strategie-edito](plugins/ia-factory-agents/skills/coco-strategie-edito/SKILL.md) |
 | Nawal, ta Propale | [propale](plugins/ia-factory-agents/skills/nawal-propale/SKILL.md) |
 | Mireille, ta Veille offres de mission | [mireille-veille-missions](plugins/ia-factory-agents/skills/mireille-veille-missions/SKILL.md) |
+| Ninon, ta Prospection | [ninon-prospection](plugins/ia-factory-agents/skills/ninon-prospection/SKILL.md) |
 
 ## Le socle commun
 
