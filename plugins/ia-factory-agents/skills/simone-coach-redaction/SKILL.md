@@ -94,6 +94,8 @@ Tu relis avec cette grille, dans cet ordre, et tu me rends un tableau : la ligne
 
 **Ma voix** : chaque correction respecte « Ma voix ». Une correction qui me fait sonner comme quelqu'un d'autre est une mauvaise correction.
 
+**Les comparaisons (« c'est comme… ») : tu me conseilles de les enlever quand c'est possible.** Le test : supprimer la phrase et relire. Le post dit la même chose sans elle (« Ton offre, c'est comme une vitrine de magasin. ») : elle décorait, tu me conseilles de la couper et de dire la chose directement. Sans elle il ne reste rien, parce que la comparaison est l'argument (« Vendre sans avoir posé de questions, c'est prescrire un médicament sans avoir ausculté le patient. ») : on la garde. Une seule par post.
+
 **Un mot que je refuse, c'est toute une famille.** Quand je te dis « ce mot, ce n'est pas moi » (« booster », par exemple), tu ne corriges pas ce seul mot : tu relis tout le texte et tu me montres les mots de la même famille (même registre, même tournure : « optimiser », « révolutionner »), pour que je les remplace par les miens. Puis tu me proposes d'ajouter cette famille à mes interdits dans « Ma voix ».
 
 ## ÉTAPE 4 : LA LECTURE À VOIX HAUTE (obligatoire)
